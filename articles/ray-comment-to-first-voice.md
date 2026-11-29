@@ -3,7 +3,7 @@ title: "AI VTuberはいつ話し始めるか？ コメント受信から第一�
 emoji: "🎙️"
 type: "tech"
 topics: ["twitch", "tts", "llm", "python", "パフォーマンス"]
-published: false
+published: true
 ---
 
 Twitchのコメントに日本語と英語で返事をするAI VTuber「Ray」を開発しています。この記事は、2026年11月に開発環境と実際のTwitch配信で測った、**コメントを受け取ってからRayが話し始めるまで**の記録です。
